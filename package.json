@@ -32,24 +32,24 @@
     "@mapbox/node-pre-gyp": "^2.0.3",
     "nobind17": "^2.0.1",
     "node-addon-api": "^8.9.2",
-    "node-gyp": "^13.1.0"
+    "node-gyp": "^13.2.0"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.7",
     "@eslint/js": "^10.0.1",
     "@types/chai": "^5.2.3",
     "@types/mocha": "^10.0.10",
-    "@types/node": "^26.6.6",
-    "@typescript-eslint/eslint-plugin": "^8.72.1",
+    "@types/node": "^26.6.12",
+    "@typescript-eslint/eslint-plugin": "^8.77.0",
     "@typescript-eslint/parser": "^8.32.1",
     "c8": "^12.0.0",
     "chai": "^6.3.0",
-    "eslint": "^10.14.0",
+    "eslint": "^10.17.0",
     "eslint-plugin-mocha": "^12.0.2",
-    "globals": "^17.14.0",
+    "globals": "^17.15.1",
     "mocha": "^12.0.3",
-    "ts-loader": "^9.6.2",
+    "ts-loader": "^10.0.0",
     "ts-node": "^10.9.2",
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
   }
 }
